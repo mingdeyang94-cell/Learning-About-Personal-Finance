@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-link-blue: #0969da;
+  --color-white: #ffffff;
+  --color-canvas-grey: #f6f8fa;
+  --color-border-grey: #d0d7de;
+  --color-muted-grey: #656d76;
+  --color-ink: #1f2328;
+  --color-success: #1f883d;
+  --color-success-hover: #1a7f37;
+  --color-warning: #9a6700;
+  --color-danger: #cf222e;
+  --color-info-subtle: #ddf4ff;
+  --color-success-subtle: #dafbe1;
+  --color-warning-subtle: #fff8c5;
+  --color-danger-subtle: #ffebe9;
+
+  --surface-page: var(--color-canvas-grey);
+  --surface-card: var(--color-white);
+  --surface-muted: var(--color-canvas-grey);
+  --text-primary: var(--color-ink);
+  --text-secondary: var(--color-muted-grey);
+  --action-primary: var(--color-link-blue);
+  --focus-ring: var(--color-link-blue);
+  --line-soft: var(--color-border-grey);
+  --line-strong: var(--color-border-grey);
+  --background: 210 29% 97%;
+  --foreground: 215 14% 14%;
+  --radius: 6px;
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background: var(--surface-page);
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100dvh; background: var(--surface-page); color: var(--text-primary); font-size: 14px; line-height: 1.5; }
+button, input, textarea, select { font: inherit; }
+button { color: inherit; }
+button, select { cursor: pointer; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+::selection { color: var(--text-primary); background: var(--color-info-subtle); }
